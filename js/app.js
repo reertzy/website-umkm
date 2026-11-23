@@ -130,7 +130,7 @@ function renderProduk(kategoriAktif = "Semua") {
   if (!produkGrid || !produkStatus) {
     console.warn("Target render produk tidak ditemukan.");
     return;
-  }
+  } // Menghindari Null
 
   const produkTampil = kategoriAktif === "Semua"
     ? produkUmkm
