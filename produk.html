@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>Kopi Zaramaraz</title>
         <link rel="stylesheet" href="css/style.css" />
-        <script src="js/app.js" defer></script>
+        <!-- <script src="js/app.js" defer></script> -->
     </head>
     <body>
         <a class="skip-link" href="#konten">Lewati ke konten utama</a>
@@ -30,7 +30,25 @@
         </header>
 
         <main id="konten" class="page">
+            
             <section aria-labelledby="kategori-title">
+                <!--Pertemuan 11-->
+                <section class="product-section" aria-labelledby="produk-title">
+                    <div class="section-heading">
+                        <h2 id="produk-title">Produk Unggulan UMKM</h2>
+                        <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
+                        <p id="produk-ringkasan">Menunggu data produk.</p>
+                        <p id="produk-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
+                        <div class="filter-bar" aria-label="Filter kategori produk">
+                            <button type="button" class="filter-button is-active" data-filter="Semua">Semua</button>
+                            <button type="button" class="filter-button" data-filter="Kopi">Kopi</button>
+                            <button type="button" class="filter-button" data-filter="Non Kopi">Non Kopi</button>
+                            <button type="button" class="filter-button" data-filter="Merchandise">Merchandise</button>
+                        </div>
+                        <div id="produk-grid" class="product-grid" aria-live="polite"></div>
+                        <div id="produk-dinamis" class="js-product-grid"></div>
+                    </div>                    
+                </section>
                 <section aria-labelledby="produk-pilihan-title">
                     <h2 id="produk-pilihan-title">Produk Best Seller Kami</h2>
                     <div class="product-grid">
@@ -89,23 +107,6 @@
                     <p id="produk-unggulan">Produk unggulan akan ditentukan melalui JavaScript.</p>
                 </div>
             </section> -->
-
-            <!--Pertemuan 11-->
-            <section class="product-section" aria-labelledby="produk-title">
-                <div class="section-heading">
-                    <h2 id="produk-title">Produk Unggulan UMKM</h2>
-                    <p id="produk-status" class="produk-status">Produk belum dimuat.</p>
-                </div>
-
-                <div class="filter-bar" aria-label="Filter kategori produk">
-                    <button type="button" class="filter-button is-active" data-filter="Semua">Semua</button>
-                    <button type="button" class="filter-button" data-filter="Kopi">Kopi</button>
-                    <button type="button" class="filter-button" data-filter="Non Kopi">Non Kopi</button>
-                    <button type="button" class="filter-button" data-filter="Merchandise">Merchandise</button>
-                </div>
-
-                <div id="produk-grid" class="product-grid" aria-live="polite"></div>
-            </section>
 
             <section aria-labelledby="harga-title">
                 <h2 id="harga-title">Daftar Harga</h2>
@@ -169,5 +170,6 @@
             <p>&copy; 2026 Kopi Zaramaraz. Seluruh hak cipta dilindungi.<br>Pekalongan Selatan</p>
         </footer>
         <script src="js/ham.js"></script>
+        <script type="module" src="js/catalog-api.js"></script>
     </body>
 </html>

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "kopi-tubruk-signature",
+    "name": "Kopi Tubruk Signature",
+    "category": "Kopi",
+    "price": 10000,
+    "stock": 12,
+    "featured": true,
+    "description": "Rasa klasik dengan aroma kuat untuk teman memulai hari."
+  },
+  {
+    "id": "caffe-latte",
+    "name": "Caffe Latte",
+    "category": "Kopi",
+    "price": 12000,
+    "stock": 0,
+    "featured": true,
+    "description": "Minuman kopi dingin dengan manis susu yang seimbang."
+  },
+  {
+    "id": "matcha-latte",
+    "name": "Matcha Latte",
+    "category": "Non Kopi",
+    "price": 15000,
+    "stock": 8,
+    "featured": true,
+    "description": "Kombinasi bubuk teh pilihan murni dan susu creamy membuat rasa yang enak."
+  },
+  {
+    "id": "milk-tea-combination",
+    "name": "Milk Tea Combination",
+    "category": "Non Kopi",
+    "price": 13500,
+    "stock": 6,
+    "featured": true,
+    "description": "Kombinasi teh lokal dan susu full cream membuat cita rasa yang khas untuk dinikmati."
+  }
+]
